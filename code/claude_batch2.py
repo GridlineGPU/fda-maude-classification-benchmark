@@ -166,7 +166,7 @@ def fetch(name):
                 stops[res.get("type")] = stops.get(res.get("type"), 0) + 1
             w.write(json.dumps(pred, ensure_ascii=False) + "\n")
     pin, pout = PRICE[st["model"]]
-    std = (tot["input"] * pin + tot["cache_read"] * pin * 0.1 + tot["cache_write"] * pin * 1.25 + tot["output"] * pout) / 1e6
+    std = (tot["input"] * pin + tot["cache_read"] * pin * 0.05 + tot["cache_write"] * pin * 1.25 + tot["output"] * pout) / 1e6
     n = max(ok + bad, 1)
     st.update({"parsed_ok": ok, "failed": bad, "stop_reasons": stops, "tokens": tot,
                "cost_standard_usd": round(std, 4), "cost_batch_usd": round(std / 2, 4),
