@@ -1,0 +1,905 @@
+{"complaint_id": "50956161", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Bacterial Infection", "specialty": "Unknown"}
+{"complaint_id": "50956162", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "50956164", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "50956165", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "50956202", "event_type": "Injury", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "50956213", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "50960208", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "50960211", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "50960213", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "50960229", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Unknown"}
+{"complaint_id": "50960239", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "50960241", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50960242", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "50960243", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50960246", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50960258", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50960262", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50966376", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "50966382", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "50966387", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "50966390", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "50966404", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "50966406", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "50966409", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "50966423", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "50975797", "event_type": "Malfunction", "device_problem": "Material Split, Cut or Torn", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "50975808", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Physical Medicine"}
+{"complaint_id": "50975836", "event_type": "Injury", "device_problem": "Premature Discharge of Battery", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "50975853", "event_type": "Malfunction", "device_problem": "Leak/Splash", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "50995529", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50995530", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hypoglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50995543", "event_type": "Malfunction", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50995578", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "50995579", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50997034", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Bacterial Infection", "specialty": "Unknown"}
+{"complaint_id": "50997045", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "50997047", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Orthopedic"}
+{"complaint_id": "50997058", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "50997072", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50997081", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "50997086", "event_type": "Injury", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "50997102", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "50997110", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51001496", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51001503", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51001512", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51001516", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "51001524", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51001528", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "51001541", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51001543", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51005995", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51006009", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51006010", "event_type": "Malfunction", "device_problem": "Battery Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51006056", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51006062", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51009790", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Physical Medicine"}
+{"complaint_id": "51009811", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available", "specialty": "Unknown"}
+{"complaint_id": "51009816", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Orthopedic"}
+{"complaint_id": "51009828", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51009844", "event_type": "Malfunction", "device_problem": "Use of Device Problem", "patient_problem": "Insufficient Information", "specialty": "Physical Medicine"}
+{"complaint_id": "51009849", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51009855", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Joint Laxity", "specialty": "Orthopedic"}
+{"complaint_id": "51017771", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51020120", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "Pain", "specialty": "Unknown"}
+{"complaint_id": "51020121", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51020154", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51021427", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51021453", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51021456", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51021461", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51022880", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51022882", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51022891", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}
+{"complaint_id": "51022894", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51022906", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51022909", "event_type": "Injury", "device_problem": "Material Rupture", "patient_problem": "Foreign Body In Patient", "specialty": "Cardiovascular"}
+{"complaint_id": "51022912", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51022918", "event_type": "Malfunction", "device_problem": "Circuit Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51022927", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51026288", "event_type": "Injury", "device_problem": "Failure to Capture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51026292", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51026293", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Physical Medicine"}
+{"complaint_id": "51026313", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51026327", "event_type": "Malfunction", "device_problem": "Injury", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51026329", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Physical Medicine"}
+{"complaint_id": "51026334", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51026352", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51026353", "event_type": "Injury", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51026357", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51026358", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51034418", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51034420", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51034421", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51034442", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51034446", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51036254", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51036264", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51036267", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51036287", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51036305", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51037086", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51037105", "event_type": "Malfunction", "device_problem": "Material Deformation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51037121", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51037125", "event_type": "Malfunction", "device_problem": "Circuit Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51037130", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51039859", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51039876", "event_type": "Malfunction", "device_problem": "Degraded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51039883", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51039887", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51039890", "event_type": "Malfunction", "device_problem": "Material Rupture", "patient_problem": "Insufficient Information", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51039904", "event_type": "Malfunction", "device_problem": "Failure to Clean Adequately", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51039911", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51039914", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51055153", "event_type": "Injury", "device_problem": "Premature Discharge of Battery", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51055185", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51055189", "event_type": "Malfunction", "device_problem": "Unintended Movement", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51055192", "event_type": "Malfunction", "device_problem": "Pacing Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51055199", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51055201", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51057338", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51057341", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51057355", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Foreign Body In Patient", "specialty": "Unknown"}
+{"complaint_id": "51057360", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51086916", "event_type": "Injury", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51086929", "event_type": "Injury", "device_problem": "Loss of or Failure to Bond", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51086934", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51086938", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51086962", "event_type": "Malfunction", "device_problem": "Battery Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51086966", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51091867", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51091877", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51091904", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51096949", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51096957", "event_type": "Malfunction", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Other patient problem", "specialty": "Cardiovascular"}
+{"complaint_id": "51096971", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51096985", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51096993", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Skin Inflammation/ Irritation", "specialty": "Unknown"}
+{"complaint_id": "51105903", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51105911", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51110154", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51110161", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51110162", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51110164", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51110176", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51110183", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51110208", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51110211", "event_type": "Injury", "device_problem": "Device Appears to Trigger Rejection", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51111589", "event_type": "Malfunction", "device_problem": "Power Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51111593", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51111603", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51111605", "event_type": "Malfunction", "device_problem": "High impedance", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51111629", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Elevated Ketones/ Diabetic Ketoacidosis", "specialty": "General Hospital"}
+{"complaint_id": "51111887", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Cardiovascular"}
+{"complaint_id": "51111896", "event_type": "Injury", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hypoglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51111905", "event_type": "Malfunction", "device_problem": "Over-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51111909", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pain", "specialty": "Cardiovascular"}
+{"complaint_id": "51111911", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51111916", "event_type": "Injury", "device_problem": "Device Appears to Trigger Rejection", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51111918", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Dyspnea", "specialty": "Unknown"}
+{"complaint_id": "51111920", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51114175", "event_type": "Injury", "device_problem": "Break", "patient_problem": "Foreign Body In Patient", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51114181", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51114193", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51114195", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "51114209", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51114212", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51114225", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51114226", "event_type": "Malfunction", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51114394", "event_type": "Injury", "device_problem": "Obstruction of Flow", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51118453", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51118458", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51118461", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51118467", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51118476", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51118482", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51118490", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51121451", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51121477", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51121478", "event_type": "Injury", "device_problem": "Blood Flow Problem", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51121492", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51123751", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51130370", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51130371", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51130372", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51130376", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51130404", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "Failure of Implant", "specialty": "Unknown"}
+{"complaint_id": "51130407", "event_type": "Malfunction", "device_problem": "Failure to Fire", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51130411", "event_type": "Malfunction", "device_problem": "Failure to Fire", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51130420", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51133432", "event_type": "Malfunction", "device_problem": "Pumping Stopped", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51133434", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51133449", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51133461", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51133506", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51133509", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51135950", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51135952", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51135955", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51135977", "event_type": "Malfunction", "device_problem": "Activation Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Radiology"}
+{"complaint_id": "51135979", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51135984", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51135995", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51135998", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51138066", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51138075", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "Insufficient Information", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51138079", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Ophthalmic"}
+{"complaint_id": "51138089", "event_type": "Malfunction", "device_problem": "Pacing Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51138098", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51138112", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Failure of Implant", "specialty": "Unknown"}
+{"complaint_id": "51141705", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51141708", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51141713", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Dental"}
+{"complaint_id": "51141735", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51141742", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51144148", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "51144174", "event_type": "Injury", "device_problem": "Material Rupture", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51150134", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51150159", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Other patient problem", "specialty": "Dental"}
+{"complaint_id": "51150175", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51150389", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51150395", "event_type": "Injury", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51150400", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51150422", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51150506", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51150512", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51150526", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51150529", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51150532", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51150533", "event_type": "Malfunction", "device_problem": "Device Alarm System", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51150534", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51150538", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51150543", "event_type": "Malfunction", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": null}
+{"complaint_id": "51150548", "event_type": "Malfunction", "device_problem": "Electrical /Electronic Property Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51150551", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51150563", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "51151454", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51151456", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51151458", "event_type": "Malfunction", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51151462", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51151464", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "Failure of Implant", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51151466", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51151468", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51151471", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51151472", "event_type": "Injury", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51151473", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51151483", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51151491", "event_type": "Injury", "device_problem": "Over-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51151502", "event_type": "Malfunction", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51151503", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51154950", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51154951", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51154976", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51155013", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51156182", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "Insufficient Information", "specialty": "Neurology"}
+{"complaint_id": "51161273", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Physical Medicine"}
+{"complaint_id": "51161279", "event_type": "Injury", "device_problem": "Obstruction of Flow", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51161307", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51161314", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51161316", "event_type": "Injury", "device_problem": "High Pacing Threshold", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51161325", "event_type": "Malfunction", "device_problem": "Low Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51161330", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "が表示"}
+{"complaint_id": "51164077", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51164078", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51164081", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51164087", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51164099", "event_type": "Malfunction", "device_problem": "Material Split, Cut or Torn", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51164106", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51164108", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51164138", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51176934", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51176953", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51177008", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Dental"}
+{"complaint_id": "51183102", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51183104", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51183105", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51183113", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51183142", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51183145", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51183146", "event_type": "Injury", "device_problem": "Device Appears to Trigger Rejection", "patient_problem": "Failure of Implant", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51183154", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51183554", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51183568", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51183576", "event_type": "Malfunction", "device_problem": "Failure to Fire", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51183584", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Arrhythmia", "specialty": "Unknown"}
+{"complaint_id": "51183587", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "Cardiovascular"}
+{"complaint_id": "51183595", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51183600", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51201452", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Other patient problem", "specialty": "General Hospital"}
+{"complaint_id": "51201484", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51201485", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51207420", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51207421", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51207425", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Inflammation", "specialty": "Dental"}
+{"complaint_id": "51207443", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51207445", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51208837", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51208880", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51213386", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51213389", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51213395", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51213417", "event_type": "Injury", "device_problem": "Device Dislodged or Dislocated", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51213419", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51213420", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51225261", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51225264", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51225266", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51225267", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51225299", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51230288", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "Hypoglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51249674", "event_type": "Malfunction", "device_problem": "Infusion or Flow Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51249687", "event_type": "Injury", "device_problem": "Device Appears to Trigger Rejection", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51249695", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Pain", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51249704", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51249705", "event_type": "Malfunction", "device_problem": "Device Alarm System", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51249707", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51250881", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51250894", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51250899", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Coagulation"}
+{"complaint_id": "51250904", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51250908", "event_type": "Malfunction", "device_problem": "Under-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51250910", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51250923", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51250926", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "General Hospital"}
+{"complaint_id": "51250946", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51250953", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51250955", "event_type": "Malfunction", "device_problem": "Pain/discomfort", "patient_problem": "Implant Pain", "specialty": "Unknown"}
+{"complaint_id": "51250960", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Joint Laxity", "specialty": "Orthopedic"}
+{"complaint_id": "51250961", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51250970", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Medical device site infection", "specialty": "Orthopedic"}
+{"complaint_id": "51263869", "event_type": "Malfunction", "device_problem": "Leak/Splash", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51263872", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51263878", "event_type": "Malfunction", "device_problem": "Material Deformation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51263879", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Pain", "specialty": "Unknown"}
+{"complaint_id": "51263880", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51263887", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "Foreign Body In Patient", "specialty": "Orthopedic"}
+{"complaint_id": "51263891", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51263894", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Radiology"}
+{"complaint_id": "51263901", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51263902", "event_type": "Injury", "device_problem": "Over-drainage", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51263904", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51278290", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51278291", "event_type": "Malfunction", "device_problem": "Device Dislodged or Dislocated", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51278297", "event_type": "Injury", "device_problem": "Device Appears to Trigger Rejection", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51278304", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51278311", "event_type": "Death", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51278344", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51278350", "event_type": "Injury", "device_problem": "Break", "patient_problem": "Inadequate Pain Relief", "specialty": "Unknown"}
+{"complaint_id": "51278370", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Unknown"}
+{"complaint_id": "51278380", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51278418", "event_type": "Malfunction", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}
+{"complaint_id": "51281859", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51281869", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ophthalmic"}
+{"complaint_id": "51281872", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}
+{"complaint_id": "51281877", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51281878", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51281884", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "Insufficient Information", "specialty": "Neurology"}
+{"complaint_id": "51281892", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51281893", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51281894", "event_type": "Injury", "device_problem": "Device Dislodged or Dislocated", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51281897", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51281900", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51281907", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51284856", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51303825", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51303826", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51303827", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51303830", "event_type": "Malfunction", "device_problem": "Pumping Stopped", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51303837", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51303850", "event_type": "Malfunction", "device_problem": "High impedance", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51303855", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51303867", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51303868", "event_type": "Malfunction", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51303869", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51303877", "event_type": "Injury", "device_problem": "Low Readings", "patient_problem": "Hypoglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51309426", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51309442", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51316572", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51316574", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "Others", "specialty": "Cardiovascular"}
+{"complaint_id": "51316575", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}
+{"complaint_id": "51316577", "event_type": "Injury", "device_problem": "Break", "patient_problem": "Failure of Implant", "specialty": "Unknown"}
+{"complaint_id": "51316580", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "Other patient problem", "specialty": "Cardiovascular"}
+{"complaint_id": "51316584", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Death", "specialty": "Unknown"}
+{"complaint_id": "51316598", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51316599", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51316602", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51316622", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51316626", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51324634", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51324637", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51324646", "event_type": "Malfunction", "device_problem": "Insulin Pump Sensing Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51324657", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51324658", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51324660", "event_type": "Injury", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51324661", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51324663", "event_type": "Injury", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51324678", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324847", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51324849", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51324853", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51324855", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51324856", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324858", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324860", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324861", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324865", "event_type": "Malfunction", "device_problem": "Device Sensing Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324866", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324867", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324869", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51324871", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324872", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324873", "event_type": "Malfunction", "device_problem": "Failure to Fire", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51324876", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Other patient problem", "specialty": "General Hospital"}
+{"complaint_id": "51324877", "event_type": "Malfunction", "device_problem": "Circuit Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324879", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324880", "event_type": "Malfunction", "device_problem": "Application Program Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324882", "event_type": "Malfunction", "device_problem": "Device Alarm System", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324883", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51324884", "event_type": "Malfunction", "device_problem": "Device Alarm System", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324887", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51324888", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51327695", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51327697", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51327700", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51327701", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51327705", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51327707", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51327712", "event_type": "Malfunction", "device_problem": "Premature Discharge of Battery", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51327720", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51327736", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51327745", "event_type": "Malfunction", "device_problem": "Pumping Stopped", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51341165", "event_type": "Malfunction", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51341176", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51341195", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51341197", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51341605", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51341615", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51341616", "event_type": "Malfunction", "device_problem": "Failure to Clean Adequately", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51341635", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51341637", "event_type": "Malfunction", "device_problem": "Failure to Fire", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51342199", "event_type": "Injury", "device_problem": "Break", "patient_problem": "Other patient problem", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51342202", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51342205", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51342220", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "Insufficient Information", "specialty": "General Hospital"}
+{"complaint_id": "51342221", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51342222", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51342223", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51342225", "event_type": "Injury", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51342228", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51342231", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51342232", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51342233", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Arrhythmia", "specialty": "Unknown"}
+{"complaint_id": "51342234", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}
+{"complaint_id": "51342236", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51342237", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51342238", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51342241", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51342246", "event_type": "Malfunction", "device_problem": "Unintended Movement", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51342251", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51342257", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Implant Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51342258", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Implant Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51342259", "event_type": "Malfunction", "device_problem": "Chaos/Random Behavior", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51353312", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51353318", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Other patient problem", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51353320", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Neurology"}
+{"complaint_id": "51353324", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Dyspnea", "specialty": "Unknown"}
+{"complaint_id": "51353351", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51353352", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51353365", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Thrombosis/Thrombus", "specialty": "Unknown"}
+{"complaint_id": "51353368", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Other patient problem", "specialty": "Cardiovascular"}
+{"complaint_id": "51353375", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51353380", "event_type": "Injury", "device_problem": "Break", "patient_problem": "Unspecified Tissue Injury", "specialty": "Neurology"}
+{"complaint_id": "51353386", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Arrhythmia", "specialty": "Cardiovascular"}
+{"complaint_id": "51353389", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51353397", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51353769", "event_type": "Injury", "device_problem": "Migration", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51353771", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51353783", "event_type": "Injury", "device_problem": "Wireless Communication Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51353786", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51353788", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51353790", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51353798", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51353800", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51353824", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51353842", "event_type": "Malfunction", "device_problem": "Electrical /Electronic Property Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51353909", "event_type": "Injury", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51357497", "event_type": "Malfunction", "device_problem": "Computer Software Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51357498", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51357500", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51357502", "event_type": "Injury", "device_problem": "Signal Artifact/Noise", "patient_problem": "Patient is Stable", "specialty": "Unknown"}
+{"complaint_id": "51357503", "event_type": "Malfunction", "device_problem": "Pacing Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357505", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51357509", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Radiology"}
+{"complaint_id": "51357513", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51357524", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357530", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51357531", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357536", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51357542", "event_type": "Malfunction", "device_problem": "Battery Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357553", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Radiology"}
+{"complaint_id": "51357554", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51357564", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51357567", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51357568", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357569", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51357570", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51357575", "event_type": "Injury", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51357578", "event_type": "Malfunction", "device_problem": "Battery Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357581", "event_type": "Malfunction", "device_problem": "Material Rupture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51357588", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357594", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51357596", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51357598", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Post-Anesthesia Care"}
+{"complaint_id": "51357599", "event_type": "Malfunction", "device_problem": "Circuit Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51357602", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Anesthesiology"}
+{"complaint_id": "51357603", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51357604", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "Syncope", "specialty": "Unknown"}
+{"complaint_id": "51357605", "event_type": "Malfunction", "device_problem": "Signal Artifact/Noise", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51361184", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51361187", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51361194", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51361196", "event_type": "Malfunction", "device_problem": "Low Readings", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51361197", "event_type": "Malfunction", "device_problem": "Battery Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51361203", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51361211", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Orthopedic"}
+{"complaint_id": "51361218", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51361220", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "Foreign Body In Patient", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51361224", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51361226", "event_type": "Malfunction", "device_problem": "Circuit Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51361227", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51361230", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}
+{"complaint_id": "51361233", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51361236", "event_type": "Malfunction", "device_problem": "Failure to Fire", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51361239", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51363384", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51363392", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51363394", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51363403", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51363408", "event_type": "Injury", "device_problem": "Material Rupture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51363410", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Abscess", "specialty": "Dental"}
+{"complaint_id": "51363411", "event_type": "Malfunction", "device_problem": "Premarker Dislodged or Dislocated", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51363416", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51363420", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51363422", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51363433", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Abscess", "specialty": "Dental"}
+{"complaint_id": "51365257", "event_type": "Injury", "device_problem": "Signal Artifact/Noise", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51365269", "event_type": "Malfunction", "device_problem": "Material Deformation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51365290", "event_type": "Injury", "device_problem": "Premature Discharge of Battery", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51365292", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51365298", "event_type": "Malfunction", "device_problem": "No Apparent Adverse Event", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51365301", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51365303", "event_type": "Injury", "device_problem": "Battery Problem", "patient_problem": "Discomfort", "specialty": "Unknown"}
+{"complaint_id": "51365313", "event_type": "Malfunction", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51365314", "event_type": "Malfunction", "device_problem": "Signal Artifact/Noise", "patient_problem": "Shock from Patient Lead(s)", "specialty": "Cardiovascular"}
+{"complaint_id": "51368704", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51368711", "event_type": "Malfunction", "device_problem": "Display or Visual Feedback Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368712", "event_type": "Malfunction", "device_problem": "Appropriate Device Problem Term/Code Not Available", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368713", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51368716", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368720", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51368721", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368727", "event_type": "Injury", "device_problem": "Obstruction of Flow", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51368737", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368754", "event_type": "Injury", "device_problem": "Obstruction of Flow", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51368756", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368757", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51368763", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368767", "event_type": "Malfunction", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51368772", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368774", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51368776", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51368777", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51371082", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Bacterial Infection", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51371086", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Thrombosis/Thrombus", "specialty": "Unknown"}
+{"complaint_id": "51371088", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51371089", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Dyspnea", "specialty": "Anesthesiology"}
+{"complaint_id": "51371090", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51371091", "event_type": "Malfunction", "device_problem": "Leak/Splash", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Pathology"}
+{"complaint_id": "51371093", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51371094", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51371096", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Ophthalmic"}
+{"complaint_id": "51371099", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Anemia", "specialty": "Orthopedic"}
+{"complaint_id": "51371100", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51371102", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51371104", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51371113", "event_type": "Malfunction", "device_problem": "Failure to Clean Adequately", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51371114", "event_type": "Malfunction", "device_problem": "Degraded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51371116", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51371118", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "Neurology"}
+{"complaint_id": "51371128", "event_type": "Malfunction", "device_problem": "Battery Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51371129", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51371132", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51381591", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51381602", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hypoglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51381605", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51381620", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51384080", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51384082", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51384086", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "General Hospital"}
+{"complaint_id": "51384089", "event_type": "Malfunction", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Unknown"}
+{"complaint_id": "51384098", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51384103", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Cardiovascular"}
+{"complaint_id": "51384105", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51384108", "event_type": "Malfunction", "device_problem": "Pacing Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51384111", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51384113", "event_type": "Injury", "device_problem": "Signal Artifact/Noise", "patient_problem": "Shock from Patient Lead(s)", "specialty": "Unknown"}
+{"complaint_id": "51384120", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51384122", "event_type": "Injury", "device_problem": "Inappropriate/Inadequate Shock/Stimulation", "patient_problem": "Shock from Patient Lead(s)", "specialty": "Unknown"}
+{"complaint_id": "51384129", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51384131", "event_type": "Malfunction", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51384979", "event_type": "Malfunction", "device_problem": "Failure to Capture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51384982", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51384985", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Skin Inflammation/ Irritation", "specialty": "Cardiovascular"}
+{"complaint_id": "51384986", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51384990", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51384991", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51384992", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51384995", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Insufficient Information", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51384996", "event_type": "Malfunction", "device_problem": "Device Sensing Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51385002", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51385007", "event_type": "Malfunction", "device_problem": "No Apparent Adverse Event", "patient_problem": "Foreign Body In Patient", "specialty": "Cardiovascular"}
+{"complaint_id": "51385012", "event_type": "Malfunction", "device_problem": "Over-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51385016", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Cardiovascular"}
+{"complaint_id": "51385028", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Bacterial Infection", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51385031", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51389352", "event_type": "Injury", "device_problem": "Material Rupture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51389359", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51389363", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51389367", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51389369", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51389377", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51389379", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Orthopedic"}
+{"complaint_id": "51389388", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unstable", "specialty": "Orthopedic"}
+{"complaint_id": "51389390", "event_type": "Injury", "device_problem": "Migration", "patient_problem": "Tachycardia", "specialty": "Unknown"}
+{"complaint_id": "51389393", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51389397", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pain", "specialty": "Unknown"}
+{"complaint_id": "51389405", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Unknown"}
+{"complaint_id": "51389408", "event_type": "Malfunction", "device_problem": "Undersensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51389410", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51389411", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51390376", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51390397", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Microbiology"}
+{"complaint_id": "51390408", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51390429", "event_type": "Injury", "device_problem": "Migration", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Sports Medicine"}
+{"complaint_id": "51390432", "event_type": "Malfunction", "device_problem": "Pumping Stopped", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51390433", "event_type": "Malfunction", "device_problem": "Communication or Transmission Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51391071", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Arrhythmia", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51391085", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Failure of Implant", "specialty": "Dental"}
+{"complaint_id": "51396220", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51396221", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396223", "event_type": "Malfunction", "device_problem": "No Apparent Adverse Event", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51396226", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396228", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51396229", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396230", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "Unknown"}
+{"complaint_id": "51396231", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396232", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51396234", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51396242", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51396243", "event_type": "Injury", "device_problem": "Apple Event", "patient_problem": "Hypersensitivity/Allergic reaction", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51396245", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51396257", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Orthopedic"}
+{"complaint_id": "51396258", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "Insufficient Information", "specialty": "Neurology"}
+{"complaint_id": "51396259", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51396840", "event_type": "Injury", "device_problem": "Pumping Stopped", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396841", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396842", "event_type": "Malfunction", "device_problem": "Inappropriate/Inadequate Shock/Stimulation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51396843", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396845", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51396846", "event_type": "Injury", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51396852", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51396861", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51396867", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "General Hospital"}
+{"complaint_id": "51396869", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396871", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396874", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51396877", "event_type": "Malfunction", "device_problem": "Activation Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396879", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51396894", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hepatolithiasis", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51396897", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51396905", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Obstetrics/Gynecology"}
+{"complaint_id": "51396906", "event_type": "Malfunction", "device_problem": "Under-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396907", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396908", "event_type": "Malfunction", "device_problem": "Under-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51396909", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51396910", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51397180", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51397189", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "General Hospital"}
+{"complaint_id": "51397192", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51397199", "event_type": "Malfunction", "device_problem": "Material Separation", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51397205", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51397218", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51397220", "event_type": "Malfunction", "device_problem": "Use of Device Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51397225", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51397229", "event_type": "Injury", "device_problem": "Material Split, Cut or Torn", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51406409", "event_type": "Malfunction", "device_problem": "Leak/Splash", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51406418", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51406419", "event_type": "Injury", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51406425", "event_type": "Malfunction", "device_problem": "Failure to Clean Adequately", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51406430", "event_type": "Malfunction", "device_problem": "Circuit Failure", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51406434", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51416343", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51417485", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417486", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417506", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417507", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51417508", "event_type": "Malfunction", "device_problem": "Obstruction of Flow", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417511", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417513", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417516", "event_type": "Malfunction", "device_problem": "No Display/Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417525", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417527", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417531", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417534", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417724", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "Cardiovascular"}
+{"complaint_id": "51417725", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417732", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Arrhythmia", "specialty": "Cardiovascular"}
+{"complaint_id": "51417733", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51417735", "event_type": "Death", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417737", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Low Blood Pressure/ Hypotension", "specialty": "General Hospital"}
+{"complaint_id": "51417738", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "Unknown"}
+{"complaint_id": "51417739", "event_type": "Death", "device_problem": "Appropriate Device Problem Term/Code Not Available", "patient_problem": "Laboratory Exception", "specialty": "Ispicket"}
+{"complaint_id": "51417740", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417743", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Tachycardia", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417745", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417749", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51417750", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Anesthesiology"}
+{"complaint_id": "51417751", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hypotension", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417753", "event_type": "Death", "device_problem": "Other device problem", "patient_problem": "Cardiac Arrest", "specialty": "Cardiovascular"}
+{"complaint_id": "51417754", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hemorrhage/Blood Loss/Bleeding", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51417755", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51417758", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Cardiac Arrest", "specialty": "General Hospital"}
+{"complaint_id": "51417760", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Radiology"}
+{"complaint_id": "51417764", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51417765", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51417767", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51423089", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51423091", "event_type": "Injury", "device_problem": "Material Rupture", "patient_problem": "Deformity/ Disfigurement", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51423093", "event_type": "Injury", "device_problem": "Leak/Splash", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51423107", "event_type": "Malfunction", "device_problem": "Loss of or Failure to Bond", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51423110", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Discomfort", "specialty": "Anesthesiology"}
+{"complaint_id": "51423126", "event_type": "Malfunction", "device_problem": "Over-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51425194", "event_type": "Malfunction", "device_problem": "Electrical /Electronic Property Problem", "patient_problem": "Insufficient Information", "specialty": "General Hospital"}
+{"complaint_id": "51425200", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425201", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425218", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425220", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425222", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425224", "event_type": "Malfunction", "device_problem": "Device Dislodged or Dislocated", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425559", "event_type": "Malfunction", "device_problem": "Pumping Stopped", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425568", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425587", "event_type": "Malfunction", "device_problem": "Charging Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425597", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51425598", "event_type": "Malfunction", "device_problem": "Corroded", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51442712", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pain", "specialty": "Unknown"}
+{"complaint_id": "51442716", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Bacterial Infection", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51442719", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51442721", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pain", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51442729", "event_type": "Injury", "device_problem": "Implant Pain", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51442739", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51442740", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51442742", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Skin Inflammation/ Irritation", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51442745", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51442750", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Hypoglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51442759", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Inflammation/ Irritation", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51442761", "event_type": "Injury", "device_problem": "Patient Device Interaction Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51442766", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hematoma", "specialty": "Unknown"}
+{"complaint_id": "51442772", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51442774", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Loss of consciousness", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51442778", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51442784", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pericardial Effusion", "specialty": "Cardiovascular"}
+{"complaint_id": "51442787", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pericardial Effusion", "specialty": "Unknown"}
+{"complaint_id": "51442791", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51442795", "event_type": "Death", "device_problem": "Migration", "patient_problem": "Foreign Body In Patient", "specialty": "Cardiovascular"}
+{"complaint_id": "51444462", "event_type": "Injury", "device_problem": "Fracture", "patient_problem": "Failure of Implant", "specialty": "Dental"}
+{"complaint_id": "51444474", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51444475", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51444554", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51448927", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51448931", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51448944", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51448954", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51448958", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51448966", "event_type": "Injury", "device_problem": "Device Sensing Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51448968", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51448970", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51448978", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51448980", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51471677", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51471697", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51471700", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51471703", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51471707", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51471722", "event_type": "Malfunction", "device_problem": "Over-Sensing", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51471730", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51471732", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51474746", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51474748", "event_type": "Malfunction", "device_problem": "Use of Device Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51474749", "event_type": "Malfunction", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51474754", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51474761", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51474768", "event_type": "Malfunction", "device_problem": "Display or Visual Feedback Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51474772", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51474778", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Obstetrics/Gynecology"}
+{"complaint_id": "51474783", "event_type": "Malfunction", "device_problem": "Failure to Clean Adequately", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51474786", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51474807", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51474812", "event_type": "Malfunction", "device_problem": "Device Dislodged or Dislocated", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51474815", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51474818", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51474819", "event_type": "Injury", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Skin Inflammation/ Irritation", "specialty": "General Hospital"}
+{"complaint_id": "51483965", "event_type": "Malfunction", "device_problem": "Break", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51483968", "event_type": "Injury", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51483969", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "Ear, Nose, Throat"}
+{"complaint_id": "51483977", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hypoglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51484979", "event_type": "Death", "device_problem": "Fracture", "patient_problem": "Unspecified Infection", "specialty": "General Hospital"}
+{"complaint_id": "51484987", "event_type": "Death", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "General Hospital"}
+{"complaint_id": "51485023", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51485059", "event_type": "Malfunction", "device_problem": "Key or Button Unresponsive/not Working", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51485089", "event_type": "Injury", "device_problem": "Failure to Capture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51485097", "event_type": "Injury", "device_problem": "Migration", "patient_problem": "Bacterial Infection", "specialty": "Unknown"}
+{"complaint_id": "51485128", "event_type": "Injury", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51485146", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51485150", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51485151", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Joint Laxity", "specialty": "Orthopedic"}
+{"complaint_id": "51485152", "event_type": "Injury", "device_problem": "Insufficient Device Problem Information", "patient_problem": "Joint Laxity", "specialty": "Orthopedic"}
+{"complaint_id": "51485154", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Pain", "specialty": "Orthopedic"}
+{"complaint_id": "51488212", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51488214", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Pain", "specialty": "Dental"}
+{"complaint_id": "51488219", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51488222", "event_type": "Malfunction", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51488227", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51488228", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Dental"}
+{"complaint_id": "51488230", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51488231", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51488252", "event_type": "Injury", "device_problem": "Loss of Osseointegration", "patient_problem": "Unspecified Infection", "specialty": "Dental"}
+{"complaint_id": "51489492", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Other patient problem", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51491294", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51491299", "event_type": "Malfunction", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51491300", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491305", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Insufficient Information", "specialty": "Orthopedic"}
+{"complaint_id": "51491308", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51491310", "event_type": "Malfunction", "device_problem": "Electrical /Electronic Property Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51491313", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491315", "event_type": "Malfunction", "device_problem": "Electrical /Electronic Property Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51491316", "event_type": "Injury", "device_problem": "Loss of Shock Absorption", "patient_problem": "Unspecified Infection", "specialty": "Orthopedic"}
+{"complaint_id": "51491321", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Neurology"}
+{"complaint_id": "51491327", "event_type": "Injury", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51491329", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51491330", "event_type": "Malfunction", "device_problem": "No Apparent Adverse Event", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51491336", "event_type": "Malfunction", "device_problem": "Fracture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Obstetrics/Gynecology"}
+{"complaint_id": "51491338", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51491342", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491345", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51491348", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491515", "event_type": "Malfunction", "device_problem": "Use of Device Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491517", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51491519", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51491544", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "Unknown"}
+{"complaint_id": "51491547", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51491552", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491555", "event_type": "Injury", "device_problem": "Failure to Capture", "patient_problem": "Other patient problem", "specialty": "Unknown"}
+{"complaint_id": "51491556", "event_type": "Injury", "device_problem": "Material Rupture", "patient_problem": "Other patient problem", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51491558", "event_type": "Malfunction", "device_problem": "Mechanical Problem", "patient_problem": "Insufficient Information", "specialty": "Ophthalmic"}
+{"complaint_id": "51491559", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491567", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51491579", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hypoglycemia", "specialty": "Unknown"}
+{"complaint_id": "51491580", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51491581", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51491588", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51491589", "event_type": "Malfunction", "device_problem": "Detachment of Device or Device Component", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51500270", "event_type": "Injury", "device_problem": "Loss of or Failure to Bond", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51500282", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51504763", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51504789", "event_type": "Malfunction", "device_problem": "Device Sensing Problem", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51504806", "event_type": "Malfunction", "device_problem": "Incorrect, Inadequate or Imprecise Result or Readings", "patient_problem": "Hyperglycemia", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51504811", "event_type": "Malfunction", "device_problem": "Material Integrity Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General Hospital"}
+{"complaint_id": "51504812", "event_type": "Malfunction", "device_problem": "Poor Quality Image", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51506065", "event_type": "Malfunction", "device_problem": "High impedance", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51506070", "event_type": "Injury", "device_problem": "Device Appears to Trigger Rejection", "patient_problem": "Capsular Contracture", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51506073", "event_type": "Malfunction", "device_problem": "High impedance", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51506077", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51506078", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51506080", "event_type": "Injury", "device_problem": "Inappropriate/Inadequate Shock/Stimulation", "patient_problem": "Shock from Patient Lead(s)", "specialty": "Unknown"}
+{"complaint_id": "51506081", "event_type": "Malfunction", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51506088", "event_type": "Malfunction", "device_problem": "Material Rupture", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Cardiovascular"}
+{"complaint_id": "51506092", "event_type": "Malfunction", "device_problem": "Wireless Communication Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51506101", "event_type": "Injury", "device_problem": "Material Twisted/Bent", "patient_problem": "Hyperglycemia", "specialty": "General Hospital"}
+{"complaint_id": "51506106", "event_type": "Malfunction", "device_problem": "Crack", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51506111", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Other patient problem", "specialty": "Anesthesiology"}
+{"complaint_id": "51506113", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Failure of Implant", "specialty": "Gastroenterology, Urology"}
+{"complaint_id": "51510597", "event_type": "Injury", "device_problem": "Fluid/Blood Leak", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "General, Plastic Surgery"}
+{"complaint_id": "51510599", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Hematoma", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51510605", "event_type": "Injury", "device_problem": "Failure to Osseointegrate", "patient_problem": "Fibrosis", "specialty": "Dental"}
+{"complaint_id": "51510655", "event_type": "Injury", "device_problem": "Device Dislodged or Dislocated", "patient_problem": "Other patient problem", "specialty": "Orthopedic"}
+{"complaint_id": "51510661", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Pericardial Effusion", "specialty": "Unknown"}
+{"complaint_id": "51510701", "event_type": "Injury", "device_problem": "Usage of Device Problem", "patient_problem": "Dizziness", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51510703", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "Foreign Body In Patient", "specialty": "Clinical Chemistry"}
+{"complaint_id": "51510716", "event_type": "Injury", "device_problem": "Over-Sensing", "patient_problem": "Arrhythmia", "specialty": "Unknown"}
+{"complaint_id": "51510717", "event_type": "Injury", "device_problem": "Other device problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51510725", "event_type": "Malfunction", "device_problem": "High impedance", "patient_problem": "Insufficient Information", "specialty": "Unknown"}
+{"complaint_id": "51510740", "event_type": "Injury", "device_problem": "Electrical /Electronic Property Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51510744", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51510745", "event_type": "Injury", "device_problem": "High impedance", "patient_problem": "No Clinical Signs, Symptoms or Conditions", "specialty": "Unknown"}
+{"complaint_id": "51510753", "event_type": "Injury", "device_problem": "Adverse Event Without Identified Device or Use Problem", "patient_problem": "Unspecified Infection", "specialty": "Unknown"}

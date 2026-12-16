@@ -1,0 +1,134 @@
+{
+ "seed": 20261219,
+ "cap": 0.05,
+ "labels_sha256": "b2c4ecbb739be72e4cfd851c6f26eb89d345a6a6189a18bf01a1a8b579b35efe",
+ "shortfall": {
+  "test 2026-10": 0,
+  "test 2026-11": 0,
+  "dev 2026-10": 0,
+  "train_recent": 2309
+ },
+ "pool_recent": 6882,
+ "raw_new_unique": 5156,
+ "splits": {
+  "test_v2": {
+   "n": 1200,
+   "ids_sha256": "804982dae745bb3335e6caa9c3eeb939496a4647f6ca86a1223b60b0711b98a6",
+   "months": {
+    "2026-10": 600,
+    "2026-11": 600
+   },
+   "top_product_codes": [
+    [
+     "QBJ",
+     60
+    ],
+    [
+     "FPA",
+     60
+    ],
+    [
+     "DZE",
+     60
+    ],
+    [
+     "QFG",
+     60
+    ],
+    [
+     "OZP",
+     60
+    ]
+   ],
+   "event_type": {
+    "Malfunction": 703,
+    "Injury": 454,
+    "Other": 18,
+    "Death": 25
+   },
+   "specialty_scored": 894
+  },
+  "dev_v2": {
+   "n": 300,
+   "ids_sha256": "c0e603a6d566bae94674c89dd04fc313bb9a9d10c6687e62d6be7559d9975762",
+   "months": {
+    "2026-10": 300
+   },
+   "top_product_codes": [
+    [
+     "QBJ",
+     15
+    ],
+    [
+     "DZE",
+     15
+    ],
+    [
+     "QFG",
+     15
+    ],
+    [
+     "OZP",
+     15
+    ],
+    [
+     "FPA",
+     15
+    ]
+   ],
+   "event_type": {
+    "Malfunction": 201,
+    "Injury": 95,
+    "Other": 2,
+    "Death": 2
+   },
+   "specialty_scored": 232
+  },
+  "train_recent": {
+   "n": 2691,
+   "ids_sha256": "f55e5226cfa900a807d30ad46395a34d86c62e53ee6c5c6e885a3b210330a99d",
+   "months": {
+    "2026-06": 57,
+    "2026-07": 902,
+    "2026-08": 750,
+    "2026-09": 982
+   },
+   "top_product_codes": [
+    [
+     "QBJ",
+     250
+    ],
+    [
+     "FPA",
+     250
+    ],
+    [
+     "DZE",
+     250
+    ],
+    [
+     "QFG",
+     250
+    ],
+    [
+     "QLG",
+     250
+    ]
+   ],
+   "event_type": {
+    "Malfunction": 1891,
+    "Injury": 784,
+    "Death": 13,
+    "Other": 3
+   },
+   "specialty_scored": 2181
+  }
+ },
+ "files": {
+  "claude_dev_v2.jsonl": "8c9d8404c213118cf7ecd45121804cefa82906b1be2749bcb1100cd2f1c1e0bc",
+  "claude_test_v2.jsonl": "14c50c01ca26821646879a06d8f2b64890f7eb789ac48cce72d1c7f8bf14b895",
+  "ft_dev_v2.template.jsonl": "3a93efb6b882fcd6c9025d93212bdcfdefbde8d1a9314910aa91aefc8427f1ac",
+  "ft_test_v2.template.jsonl": "cefcd6822cab675355d3a078ba08a12bebcfd1c02730ae0d9bba5664f6a222d0",
+  "train_chat_v2.jsonl": "e51d862361f69a401a87ceb2917d8d93b05b841e9ae6a2a607f655d5918971a3"
+ }
+}

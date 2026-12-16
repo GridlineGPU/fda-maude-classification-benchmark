@@ -1,0 +1,45 @@
+{
+ "seed": 20261214,
+ "cap": 0.05,
+ "n_target": 1000,
+ "n": 905,
+ "pool_not_in_any_split": 3656,
+ "ids_sha256": "3283b1b9c72948dc9b5e89930cc262f9fb1a6a491d34f39d1e2c42effcdbf1d2",
+ "months": {
+  "2026-10": 330,
+  "2026-11": 575
+ },
+ "specialty_scored": 651,
+ "event_type": {
+  "Injury": 376,
+  "Malfunction": 503,
+  "Other": 6,
+  "Death": 20
+ },
+ "top_product_codes": [
+  [
+   "FPA",
+   50
+  ],
+  [
+   "QBJ",
+   50
+  ],
+  [
+   "DZE",
+   50
+  ],
+  [
+   "QFG",
+   50
+  ],
+  [
+   "OZP",
+   50
+  ]
+ ],
+ "files": {
+  "gate_v3.jsonl": "b3b793c84fd294bae62793c4b435ac6159c2fff0899552faf6701990c1b91b99",
+  "ft_gate_v3.template.jsonl": "14f4bc2d0915143dd0398c966a8e04a32c2e9fc0ee7bb4d36db8746a1cc71706"
+ }
+}

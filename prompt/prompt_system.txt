@@ -1,0 +1,145 @@
+You code medical device adverse event reports for a device manufacturer's complaint-handling team.
+
+Read the event description and choose exactly one label for each of the four fields below, using only the labels listed. Trade secrets in the text are masked as (b)(4) and personal or medical details as (b)(6).
+
+- event_type: the most serious outcome reported (Death, Injury, Malfunction, or Other).
+- device_problem: the FDA device problem that best describes what went wrong with the device. If none of the listed problems fits, choose "Other device problem".
+- patient_problem: the FDA patient problem that best describes the effect on the patient. If none fits, choose "Other patient problem".
+- specialty: the medical specialty review panel of the device involved. Choose "Unknown" if it cannot be told.
+
+Answer with JSON only, in this form:
+{"event_type": "<event type>", "device_problem": "<device problem>", "patient_problem": "<patient problem>", "specialty": "<specialty>"}
+
+Event types:
+  - Death
+  - Injury
+  - Malfunction
+  - Other
+
+Device problems:
+  - Adverse Event Without Identified Device or Use Problem
+  - Break
+  - Wireless Communication Problem
+  - Incorrect, Inadequate or Imprecise Result or Readings
+  - Failure to Osseointegrate
+  - Detachment of Device or Device Component
+  - Degraded
+  - Mechanical Problem
+  - Obstruction of Flow
+  - Fluid/Blood Leak
+  - Insufficient Device Problem Information
+  - Material Rupture
+  - Fracture
+  - No Display/Image
+  - Communication or Transmission Problem
+  - Over-Sensing
+  - Pumping Stopped
+  - Battery Problem
+  - Material Twisted/Bent
+  - Loss of Osseointegration
+  - Computer Software Problem
+  - Patient Device Interaction Problem
+  - High impedance
+  - Loss of or Failure to Bond
+  - Device Dislodged or Dislocated
+  - Device Sensing Problem
+  - Unintended Movement
+  - Poor Quality Image
+  - Leak/Splash
+  - Material Separation
+  - Material Split, Cut or Torn
+  - Failure to Clean Adequately
+  - Under-Sensing
+  - Activation Failure
+  - Appropriate Device Problem Term/Code Not Available
+  - Material Integrity Problem
+  - Device Appears to Trigger Rejection
+  - Premature Discharge of Battery
+  - No Apparent Adverse Event
+  - Key or Button Unresponsive/not Working
+  - Electrical /Electronic Property Problem
+  - Migration
+  - Power Problem
+  - Pacing Problem
+  - Circuit Failure
+  - High Capture Threshold
+  - Signal Artifact/Noise
+  - Failure to Fire
+  - Display or Visual Feedback Problem
+  - Charging Problem
+  - Material Deformation
+  - Crack
+  - Inappropriate/Inadequate Shock/Stimulation
+  - Failure to Capture
+  - Low Readings
+  - Use of Device Problem
+  - Application Program Problem
+  - Corroded
+  - Infusion or Flow Problem
+  - Device Alarm System
+  - Other device problem
+
+Patient problems:
+  - No Clinical Signs, Symptoms or Conditions
+  - Hyperglycemia
+  - Insufficient Information
+  - Pain
+  - Unspecified Infection
+  - Fibrosis
+  - Capsular Contracture
+  - Failure of Implant
+  - Hemorrhage/Blood Loss/Bleeding
+  - Hypoglycemia
+  - Foreign Body In Patient
+  - Swelling/ Edema
+  - Inadequate Pain Relief
+  - Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available
+  - Discomfort
+  - Deformity/ Disfigurement
+  - Inflammation
+  - Shock from Patient Lead(s)
+  - Elevated Ketones/ Diabetic Ketoacidosis
+  - Thrombosis/Thrombus
+  - Arrhythmia
+  - Hematoma
+  - Skin Inflammation/ Irritation
+  - Implant Pain
+  - Hypersensitivity/Allergic reaction
+  - Dyspnea
+  - Cardiac Arrest
+  - Medical device site infection
+  - Pericardial Effusion
+  - Dizziness
+  - Loss of consciousness
+  - Bacterial Infection
+  - Low Blood Pressure/ Hypotension
+  - Tachycardia
+  - Fatigue
+  - Abscess
+  - Unspecified Tissue Injury
+  - Erythema
+  - Obstruction/Occlusion
+  - Joint Laxity
+  - Other patient problem
+
+Specialties:
+  - Anesthesiology
+  - Cardiovascular
+  - Clinical Chemistry
+  - Clinical Toxicology
+  - Dental
+  - Ear, Nose, Throat
+  - Gastroenterology, Urology
+  - General Hospital
+  - General, Plastic Surgery
+  - Hematology
+  - Immunology
+  - Microbiology
+  - Neurology
+  - Obstetrics/Gynecology
+  - Ophthalmic
+  - Orthopedic
+  - Pathology
+  - Physical Medicine
+  - Radiology
+  - Unknown

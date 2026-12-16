@@ -1,0 +1,150 @@
+{
+ "n": 300,
+ "n_scored": {
+  "event_type": 300,
+  "device_problem": 300,
+  "patient_problem": 300,
+  "specialty": 232
+ },
+ "months": {
+  "2026-10": 300
+ },
+ "arms": {
+  "v1": {
+   "event_type": {
+    "accuracy": 0.9266666666666666,
+    "by_month": {
+     "2026-10": 0.9266666666666666
+    },
+    "missing_or_invalid": 0,
+    "macro_f1": 0.9170755055641976,
+    "macro_f1_classes": 2
+   },
+   "device_problem": {
+    "accuracy": 0.6,
+    "by_month": {
+     "2026-10": 0.6
+    },
+    "missing_or_invalid": 4
+   },
+   "patient_problem": {
+    "accuracy": 0.8733333333333333,
+    "by_month": {
+     "2026-10": 0.8733333333333333
+    },
+    "missing_or_invalid": 2
+   },
+   "specialty": {
+    "accuracy": 0.7586206896551724,
+    "by_month": {
+     "2026-10": 0.7586206896551724
+    },
+    "missing_or_invalid": 2,
+    "macro_f1": 0.7966820594676158,
+    "macro_f1_classes": 5
+   }
+  },
+  "v2": {
+   "event_type": {
+    "accuracy": 0.94,
+    "by_month": {
+     "2026-10": 0.94
+    },
+    "missing_or_invalid": 0,
+    "macro_f1": 0.9328706473614934,
+    "macro_f1_classes": 2
+   },
+   "device_problem": {
+    "accuracy": 0.5966666666666667,
+    "by_month": {
+     "2026-10": 0.5966666666666667
+    },
+    "missing_or_invalid": 2
+   },
+   "patient_problem": {
+    "accuracy": 0.8666666666666667,
+    "by_month": {
+     "2026-10": 0.8666666666666667
+    },
+    "missing_or_invalid": 1
+   },
+   "specialty": {
+    "accuracy": 0.75,
+    "by_month": {
+     "2026-10": 0.75
+    },
+    "missing_or_invalid": 3,
+    "macro_f1": 0.776464790403365,
+    "macro_f1_classes": 5
+   }
+  }
+ },
+ "pairs": {
+  "v1 - v2": {
+   "event_type": {
+    "diff_acc": -0.013333333333333334,
+    "ci95": [
+     -0.03333333333333333,
+     0.006666666666666667
+    ],
+    "one_sided_lb95": -0.03,
+    "mcnemar_p": 0.34375,
+    "discordant": [
+     3,
+     7
+    ],
+    "gap_by_month": {
+     "2026-10": -0.013333333333333334
+    }
+   },
+   "device_problem": {
+    "diff_acc": 0.0033333333333333335,
+    "ci95": [
+     -0.03333333333333333,
+     0.04
+    ],
+    "one_sided_lb95": -0.02666666666666667,
+    "mcnemar_p": 1.0,
+    "discordant": [
+     17,
+     16
+    ],
+    "gap_by_month": {
+     "2026-10": 0.0033333333333333335
+    }
+   },
+   "patient_problem": {
+    "diff_acc": 0.006666666666666667,
+    "ci95": [
+     -0.023333333333333334,
+     0.03666666666666667
+    ],
+    "one_sided_lb95": -0.016666666666666666,
+    "mcnemar_p": 0.8238029479980469,
+    "discordant": [
+     11,
+     9
+    ],
+    "gap_by_month": {
+     "2026-10": 0.006666666666666667
+    }
+   },
+   "specialty": {
+    "diff_acc": 0.008620689655172414,
+    "ci95": [
+     -0.034482758620689655,
+     0.05172413793103448
+    ],
+    "one_sided_lb95": -0.02586206896551724,
+    "mcnemar_p": 0.8388197422027588,
+    "discordant": [
+     13,
+     11
+    ],
+    "gap_by_month": {
+     "2026-10": 0.008620689655172414
+    }
+   }
+  }
+ }
+}
