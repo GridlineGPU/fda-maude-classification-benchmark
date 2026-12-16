@@ -4,6 +4,8 @@ A benchmark for coding FDA MAUDE medical device adverse event reports, with Grid
 
 Author: Akshit Pareek, Gridline.
 
+The fine-tuned model (v2 LoRA adapter for Qwen3.5-4B) is on Hugging Face: https://huggingface.co/gridlinegpu/maude-coder-qwen3.5-4b-lora
+
 ## The task
 
 Each MAUDE report is a short redacted narrative. A model reads it and gives one label for each of four fields. A label is correct if it is on the label list and is one of the codes the reporter filed for that field (a report can carry several device or patient problem codes; any of them counts).
