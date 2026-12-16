@@ -99,7 +99,10 @@ The fine-tuned model codes reports; it is not a medical or clinical model. Accur
 ## Licences
 
 - Code: MIT (`LICENSE`).
-- Label lists, splits, gold files, prompts, predictions and results: CC BY 4.0 (`DATA_LICENSE.md`).
-- The underlying data: provided by the U.S. Food and Drug Administration (open.fda.gov) through the openFDA device adverse-event API, public domain (CC0). This analysis is not endorsed by the FDA.
+- Our label lists, splits, prompts, pre-registrations, qwen3.5-4b predictions and results: CC BY 4.0.
+- Gold files: FDA data, public domain (CC0). Data provided by the U.S. Food and Drug Administration (open.fda.gov) through the openFDA device adverse-event API. This analysis is not endorsed by the FDA, and adverse event reports alone do not establish that a device caused an event.
+- Claude and open-model predictions: included for checking and rescoring, not licensed by us; they fall under their providers' terms.
+
+`DATA_LICENSE.md` lists exactly which files each licence covers.
 
 Claude is a trademark of Anthropic, and this study is not endorsed by Anthropic. Claude's predictions were produced through Anthropic's Message Batches API in December 2026.
