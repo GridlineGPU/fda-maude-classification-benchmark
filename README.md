@@ -6,13 +6,13 @@ Author: Akshit Pareek, Gridline.
 
 ## The task
 
-Each MAUDE report is a short redacted narrative. A model reads it and gives four codes, as filed by the reporter:
+Each MAUDE report is a short redacted narrative. A model reads it and gives one label for each of four fields. A label is correct if it is on the label list and is one of the codes the reporter filed for that field (a report can carry several device or patient problem codes; any of them counts).
 
 | field | choices | scored on |
 |---|---|---|
 | event type | malfunction, injury, death, other | every report |
-| device problem | 61 codes (multi-label; exact set match) | every report |
-| patient problem | 41 codes (multi-label; exact set match) | every report |
+| device problem | 61 codes | every report |
+| patient problem | 41 codes | every report |
 | medical specialty | 20 review panels | reports where openFDA gives one |
 
 The label lists (`meta/labels.json`) come from the training reports only. Gold is the codes in the reports as filed; nothing was re-labelled.
@@ -59,7 +59,7 @@ Claude Opus 5.5 rejects temperature settings and Sonnet 5.5 accepts only the def
 ## Score your own model
 
 1. Fetch the narratives for a window with `code/pull_maude.py` and the ids in `meta/` or `v2/meta/` (the narratives are not redistributed here; openFDA serves them).
-2. Write one JSON line per report: `{"custom_id": "<complaint_id>", "pred": {"event_type": "...", "device_problem": [...], "patient_problem": [...], "specialty": "..."}}`. Copy the shape from any file in `preds/`.
+2. Write one JSON line per report: `{"complaint_id": "...", "event_type": "...", "device_problem": "...", "patient_problem": "...", "specialty": "..."}`, one label per field. Copy the shape from any file in `t0/preds/`.
 3. Score it next to the published models:
 
 ```
