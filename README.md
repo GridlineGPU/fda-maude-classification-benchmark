@@ -6,6 +6,8 @@ Author: Akshit Pareek, Gridline.
 
 The fine-tuned model (v2 LoRA adapter for Qwen3.5-4B) is on Hugging Face: https://huggingface.co/gridlinegpu/fda-maude-report-classifier-4b
 
+Results, cost and methodology: https://gridlinegpu.com/benchmarks/fda-maude · Case study: https://gridlinegpu.com/blog/fda-device-reports
+
 ## The task
 
 Each MAUDE report is a short redacted narrative. A model reads it and gives one label for each of four fields. A label is correct if it is on the label list and is one of the codes the reporter filed for that field (a report can carry several device or patient problem codes; any of them counts).
