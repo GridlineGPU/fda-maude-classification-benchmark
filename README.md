@@ -4,7 +4,7 @@ A benchmark for coding FDA MAUDE medical device adverse event reports, with Grid
 
 Author: Akshit Pareek, Gridline.
 
-The fine-tuned model (v2 LoRA adapter for Qwen3.5-4B) is on Hugging Face: https://huggingface.co/gridlinegpu/maude-coder-qwen3.5-4b-lora
+The fine-tuned model (v2 LoRA adapter for Qwen3.5-4B) is on Hugging Face: https://huggingface.co/gridlinegpu/fda-maude-report-classifier-4b
 
 ## The task
 
