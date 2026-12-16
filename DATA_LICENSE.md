@@ -12,7 +12,7 @@ Licensed under the Creative Commons Attribution 4.0 International licence (CC BY
 - the predictions of the qwen3.5-4b models, base and fine-tuned (`preds/ours-*`, `preds/base-*`, `t0/preds/`, `v2/preds/`, `v3/preds/`);
 - the scorer outputs (`results/`, `*/results/`, `open/*.json`).
 
-Attribution: "MAUDE coding benchmark, Gridline (2026)".
+Attribution: "FDA MAUDE classification benchmark, Gridline (2026)".
 
 ## FDA data: public domain
 

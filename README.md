@@ -1,4 +1,4 @@
-# MAUDE coding benchmark: FDA device reports, a fine-tuned 4B model, Claude and open models
+# FDA MAUDE classification benchmark: FDA device reports, a fine-tuned 4B model, Claude and open models
 
 A benchmark for coding FDA MAUDE medical device adverse event reports, with Gridline's case study results. It holds the splits, gold labels, label lists, prompt, scorer, dated pre-registrations and every model's predictions, so any result can be rescored and any new model can be scored the same way.
 
